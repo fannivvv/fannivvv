@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hiya, I'm Frances 👋
 
-<!--
-**fannivvv/fannivvv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+theoretical physicist + software engineer. just hit my first month in web3/crypto. 
 
-Here are some ideas to get you started:
+**Research:** urban knowledge-diffusion modelling (UCL CASA, UK) · two-photon vision + enzyme
+phase-separation simulations (UCL Physics, UK) · organic electrochemical
+biosensors + materials science using x-ray diffraction (KTH Royal Institute of Technology, Sweden)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Also:** UK Chapter Lead, IWIB4AI (AI ethics) · 4x conference keynote speaker · 4 hackathon placements 
+
+**Stack:** Python · Julia · TypeScript · Rust · Solana · Hedera · JavaScript · Ethereum 
+
+## Projects
+
+| Project | What it does | Result |
+|---|---|---|
+| [Hindsight](https://github.com/fannivvv/hindsight) | AI trading agents earn autonomy through publicly scored forecasts on Hedera | Live on testnet |
+| [VinTab](https://github.com/fannivvv/techlana) | Trust layer for AI shopping agents: scam detection, spending rules, USDC escrow on Solana | 5th, Solana track + honorary mention, ALFRD | 
+| Credence | Agents earn vault spending limits by forecasting honestly (Rust, Solana) 
+
+## Hackathons
+- 4th, AgentVerse (Nov 2026)
+- 3rd, Canva Gen C (Oct 2026)
+- 3rd, IKU Womxn in STEM (Oct 2026)
+- 5th (Solana track) + honorary mention, ALFRD (Dec 2026)
+
+[LinkedIn](https://www.linkedin.com/in/fanni-välisalo) · [X](https://x.com/FanniValisalo)

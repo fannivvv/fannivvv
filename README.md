@@ -1,6 +1,6 @@
 # Hiya, I'm Frances 👋
 
-theoretical physicist + software engineer. just hit my first month in web3/crypto. 
+theoretical physicist + software engineer. 
 
 **Research:** urban knowledge-diffusion modelling (UCL CASA, UK) · two-photon vision + enzyme
 phase-separation simulations (UCL Physics, UK) · organic electrochemical

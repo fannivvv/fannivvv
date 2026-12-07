@@ -8,7 +8,7 @@ biosensors + materials science using x-ray diffraction (KTH Royal Institute of T
 
 **Also:** UK Chapter Lead, IWIB4AI (AI ethics) · 4x conference keynote speaker · 4 hackathon placements 
 
-**Stack:** Python · Julia · TypeScript · Rust · Solana · Hedera · JavaScript · Ethereum 
+**Stack:** Python · Julia · Wolfram Mathematica · TypeScript · Rust · Solana · Hedera · JavaScript · Ethereum 
 
 ## Projects
 

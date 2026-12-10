@@ -1,6 +1,6 @@
 # Hiya, I'm Frances 👋
 
-theoretical physicist + software engineer in web3/DeFi/agentic AI. 
+theoretical physicist + software engineer in DeFi & agentic AI. 
 
 **Research:** urban knowledge-diffusion modelling (UCL CASA, UK) · two-photon vision + enzyme
 phase-separation simulations (UCL Physics, UK) · organic electrochemical

@@ -20,8 +20,8 @@ biosensors + materials science using x-ray diffraction (KTH Royal Institute of T
 | [Credence](https://github.com/fannivvv/Credence) | Risk desk for AI trading agents: each agent gets the perps leverage its forecast record has earned, and the vault enforces it (Rust, Solana) | |
 
 ## Hackathons
-- Shortlisted for live judging (top 20% of 595 projects), ETHGlobal Agentic Markets (Dec 2026), one month into crypto
-- 5th (Solana track) + honorary mention, ALFRD (Dec 2026)
+- Shortlisted for live judging (top 20% of 595 projects), ETHGlobal Agentic Markets hackathon (Dec 2026), one month into crypto
+- 5th (Solana track) + honorary mention, ALFRD Financial Infrastructure hackathon (Dec 2026)
 - 4th, AgentVerse (Nov 2026)
 - 3rd, Canva Gen C (Oct 2026)
 - 3rd, IKU Womxn in STEM (Oct 2026)

@@ -15,6 +15,7 @@ biosensors + materials science using x-ray diffraction (KTH Royal Institute of T
 | Project | What it does | Result |
 |---|---|---|
 | [Hindsight](https://github.com/fannivvv/hindsight) | AI trading agents earn autonomy through publicly scored forecasts on Hedera |Shortlisted for live judging (top 20% of 595 projects), ETHGlobal Agentic Markets |
+| [Hindsight 2.0 scoring engine](https://github.com/fannivvv/hindsight-2.0-scoring-engine) | Preregistered tests of a rule that sets how much an AI trading agent may trade, from whether its forecasts beat no-skill benchmarks | Safe against every no-skill strategy tested; conservative with moderate skill. Live test running |
 | [VinTab](https://github.com/fannivvv/techlana) | Trust layer for AI shopping agents: scam detection, spending rules, USDC escrow on Solana | 5th, Solana track + honorary mention, ALFRD | 
 | [Credence](https://github.com/fannivvv/Credence) | Risk desk for AI trading agents: each agent gets the perps leverage its forecast record has earned, and the vault enforces it (Rust, Solana) | |
 

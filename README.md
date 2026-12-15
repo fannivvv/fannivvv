@@ -18,6 +18,7 @@ biosensors + materials science using x-ray diffraction (KTH Royal Institute of T
 | [Hindsight 2.0 scoring engine](https://github.com/fannivvv/hindsight-2.0-scoring-engine) | Preregistered tests of a rule that sets how much an AI trading agent may trade, from whether its forecasts beat no-skill benchmarks | Safe against every no-skill strategy tested; conservative with moderate skill. Live test running |
 | [VinTab](https://github.com/fannivvv/techlana) | Trust layer for AI shopping agents: scam detection, spending rules, USDC escrow on Solana | 5th, Solana track + honorable mention, ALFRD | 
 | [Credence](https://github.com/fannivvv/Credence) | Risk desk for AI trading agents: each agent gets the perps leverage its forecast record has earned, and the vault enforces it (Rust, Solana) | |
+| [Q-Day Range](https://github.com/fannivvv/q-day-range) | Open range that attacks post-quantum migration designs for AI-agent payments as if a quantum computer already existed, and shows which designs hold ([play it](https://qdr-90adee78.vercel.app)) | |
 
 ## Hackathons
 - Shortlisted for live judging (top 20% of 595 projects), ETHGlobal Agentic Markets hackathon (Dec 2026), one month into crypto

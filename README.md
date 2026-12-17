@@ -6,7 +6,7 @@ theoretical physicist + software engineer in DeFi & agentic AI.
 phase-separation simulations (UCL Physics, UK) · organic electrochemical
 biosensors + materials science using x-ray diffraction (KTH Royal Institute of Technology, Sweden)
 
-**Also:** UK Chapter Lead, IWIB4AI (AI ethics) · Deputy Head, UCL Claude Builder Club (AI ethics) · 4x conference keynote speaker 
+**Also:** UK Youth Chapter Lead + advisor, IWIB4AI (AI ethics) · Deputy Head, UCL Claude Builder Club (AI ethics) · 4x conference keynote speaker 
 
 **Stack:** Python · Julia · Wolfram Mathematica · TypeScript · Rust · Solana · Hedera · JavaScript · Ethereum 
 

@@ -10,7 +10,7 @@ biosensors + materials science using x-ray diffraction (KTH Royal Institute of T
 
 **Stack:** Python · Julia · Wolfram Mathematica · TypeScript · Rust · Solana · Hedera · JavaScript · Ethereum 
 
-## Projects
+## Highlighted Projects
 
 | Project | What it does | Result |
 |---|---|---|

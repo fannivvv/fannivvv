@@ -22,8 +22,8 @@ biosensors + materials science using x-ray diffraction (KTH Royal Institute of T
 ## Hackathons
 - Shortlisted for live judging (top 20% of 595 projects), ETHGlobal Agentic Markets hackathon (Dec 2026), one month into crypto
 - 5th (Solana track) + honorary mention, ALFRD Financial Infrastructure hackathon (Dec 2026)
-- 4th, AgentVerse (Nov 2026)
-- 3rd, Canva Gen C (Oct 2026)
-- 3rd, IKU Womxn in STEM (Oct 2026)
+- 4th, AgentVerse hackathon (Nov 2026)
+- 3rd, Canva Gen C hackathon (Oct 2026)
+- 3rd, IKU Womxn in STEM hackathon (Oct 2026)
 
 [LinkedIn](https://www.linkedin.com/in/fanni-välisalo) · [X](https://x.com/FanniValisalo)
